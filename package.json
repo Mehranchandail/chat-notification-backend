@@ -1,0 +1,9 @@
+{
+  "name": "chat-notification-backend",
+  "version": "1.0.0",
+  "description": "OneSignal Push Notification Backend for Chat App",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
